@@ -1,0 +1,11 @@
+$GARFIELD — LASER POINTER
+
+FISIERE
+  index.html  - tot site-ul (model 3D, poze, cod si o copie de rezerva a video-ului)
+  clip.mp4    - video-ul de fundal (se incarca mai repede asa)
+  config.js   - singurul fisier pe care il editezi: CA, X, TikTok, Pump.fun
+
+GITHUB PAGES / NETLIFY / VERCEL
+  Urca toate 3 fisierele in radacina repo-ului. Daca uiti clip.mp4, site-ul
+  foloseste automat copia video din index.html, deci video-ul tot se vede.
+NU deschide index.html cu dublu-click din calculator (blocheaza modelul 3D).
